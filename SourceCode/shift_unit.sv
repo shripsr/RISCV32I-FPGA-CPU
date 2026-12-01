@@ -9,7 +9,7 @@ module shift_unit(
 		SHIFT_SLL = 2'b00,
 		SHIFT_SRL = 2'b01,
 		SHIFT_SRA = 2'b10
-	}logic_op_e;
+	}shift_op_e;
 
 	always_comb begin
 	
