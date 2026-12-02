@@ -9,11 +9,11 @@ module instr_mem(
 
     initial begin
         for (int i = 0; i < DEPTH; i++)
-            mem[i] = 32'b0;
+            mem[i] = 32'h00000013;
 
         $readmemh("program.hex", mem);
     end
 
-    assign instr = mem[addr[9:2]]; //increase first addr size according to bit size 
+    assign instr = mem[addr[$clog2(DEPTH)+1:2]]; 
 
 endmodule
